@@ -1,0 +1,64 @@
+{
+  "projects": [
+    {
+      "id": "subject-search",
+      "title": "Subject Search",
+      "titleAr": "البحث عن المواد",
+      "url": "https://subjectsearch.tech/",
+      "icon": "📚",
+      "description": "منصة للبحث عن المواد والمحاضرين في الجامعة السعودية الإلكترونية",
+      "descriptionEn": "Platform to search for courses and instructors at SEU",
+      "category": "education",
+      "featured": true
+    },
+    {
+      "id": "gpa-calculator",
+      "title": "GPA Calculator",
+      "titleAr": "حاسبة المعدل",
+      "url": "https://fxrg.github.io/GPA-SEU/",
+      "icon": "📊",
+      "description": "حاسبة لحساب المعدل التراكمي لطلاب الجامعة السعودية الإلكترونية",
+      "descriptionEn": "GPA calculator for SEU students",
+      "category": "tools",
+      "featured": true
+    }
+  ],
+  "wallpapers": [
+    {
+      "id": "default",
+      "name": "افتراضي",
+      "nameEn": "Default",
+      "gradient": "linear-gradient(135deg, #0A6ED1 0%, #055AAB 50%, #2A2D36 100%)"
+    },
+    {
+      "id": "ocean",
+      "name": "المحيط",
+      "nameEn": "Ocean",
+      "gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+    },
+    {
+      "id": "sunset",
+      "name": "غروب الشمس",
+      "nameEn": "Sunset",
+      "gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"
+    },
+    {
+      "id": "forest",
+      "name": "الغابة",
+      "nameEn": "Forest",
+      "gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"
+    },
+    {
+      "id": "night",
+      "name": "الليل",
+      "nameEn": "Night",
+      "gradient": "linear-gradient(135deg, #2c3e50 0%, #34495e 100%)"
+    },
+    {
+      "id": "aurora",
+      "name": "الشفق القطبي",
+      "nameEn": "Aurora",
+      "gradient": "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)"
+    }
+  ]
+}

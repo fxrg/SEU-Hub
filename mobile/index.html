@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#0A6ED1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>SEU-Hub Mobile</title>
+    <link rel="stylesheet" href="../shared/colors.css">
+    <link rel="stylesheet" href="../shared/fonts.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="../shared/i18n.js"></script>
+</head>
+<body>
+    <!-- Mobile OS Container -->
+    <div class="mobile-os">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-left">
+                <span class="status-time" id="statusTime">00:00</span>
+            </div>
+            <div class="status-center">
+                <div class="notch"></div>
+            </div>
+            <div class="status-right">
+                <svg class="status-icon" width="16" height="16" viewBox="0 0 24 24">
+                    <path d="M1 6h22M1 12h22M1 18h22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <svg class="status-icon" width="16" height="16" viewBox="0 0 24 24">
+                    <path d="M12 2v20M5 9l7 7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="battery-icon">
+                    <div class="battery-level"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Screen Container -->
+        <div class="screen-container">
+            <!-- Home Screen -->
+            <div class="home-screen active" id="homeScreen">
+                <div class="wallpaper-mobile"></div>
+                
+                <!-- Widget Area -->
+                <div class="widget-area">
+                    <div class="widget-card">
+                        <h3>مرحباً بك</h3>
+                        <p>الثلاثاء، 5 نوفمبر 2025</p>
+                    </div>
+                </div>
+                
+                                <!-- App Pages -->
+                                <div class="home-pages" id="homePages">
+                                    <div class="home-page" data-page="0">
+                                        <div class="app-grid-mobile">
+                    <div class="app-icon-mobile" data-app="subject-search">
+                        <div class="app-icon-image">
+                            <svg width="56" height="56" viewBox="0 0 48 48">
+                                <defs>
+                                    <linearGradient id="mIconGradBlue" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#0EA5E9"/>
+                                        <stop offset="100%" stop-color="#0A6ED1"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="48" height="48" rx="12" fill="url(#mIconGradBlue)"/>
+                                <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                                <path d="M20 14L20 34M20 14L28 22M20 14L12 22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="app-name" data-i18n="Subject Search">Subject<br>Search</span>
+                    </div>
+                    
+                    <div class="app-icon-mobile" data-app="gpa-seu">
+                        <div class="app-icon-image">
+                            <svg width="56" height="56" viewBox="0 0 48 48">
+                                <defs>
+                                    <linearGradient id="mIconGradGreen" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#34D399"/>
+                                        <stop offset="100%" stop-color="#16A34A"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="48" height="48" rx="12" fill="url(#mIconGradGreen)"/>
+                                <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                                <path d="M14 28L20 18L26 28L32 18" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="app-name" data-i18n="GPA Calculator">GPA<br>Calculator</span>
+                    </div>
+                    
+                    <div class="app-icon-mobile" data-app="settings">
+                        <div class="app-icon-image">
+                            <svg width="56" height="56" viewBox="0 0 48 48">
+                                <defs>
+                                    <linearGradient id="mIconGradGray" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#9CA3AF"/>
+                                        <stop offset="100%" stop-color="#6B7280"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="48" height="48" rx="12" fill="url(#mIconGradGray)"/>
+                                <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                                <circle cx="24" cy="24" r="6" stroke="white" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                        <span class="app-name" data-i18n="Settings">الإعدادات</span>
+                    </div>
+                    
+                    <div class="app-icon-mobile" data-app="browser">
+                        <div class="app-icon-image">
+                            <svg width="56" height="56" viewBox="0 0 48 48">
+                                <defs>
+                                    <linearGradient id="mIconGradCyan" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#22D3EE"/>
+                                        <stop offset="100%" stop-color="#0EA5E9"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="48" height="48" rx="12" fill="url(#mIconGradCyan)"/>
+                                <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                                <circle cx="24" cy="24" r="10" stroke="white" stroke-width="2" fill="none"/>
+                                <path d="M14 24h20M24 14v20" stroke="white" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <span class="app-name" data-i18n="Browser">المتصفح</span>
+                    </div>
+                    
+                    <div class="app-icon-mobile" data-app="app-store">
+                        <div class="app-icon-image">
+                            <svg width="56" height="56" viewBox="0 0 48 48">
+                                <defs>
+                                    <linearGradient id="mIconGradPurple" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#A78BFA"/>
+                                        <stop offset="100%" stop-color="#8B5CF6"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="48" height="48" rx="12" fill="url(#mIconGradPurple)"/>
+                                <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                                <path d="M10 18h28l-2 20H12l-2-20zm6-2a4 4 0 0 1 8 0m0 0a4 4 0 0 0 8 0" stroke="white" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                        <span class="app-name" data-i18n="App Store">المتجر</span>
+                    </div>
+                                        </div>
+                                    </div>
+                                    <div class="home-page" data-page="1">
+                                        <div class="app-grid-mobile" id="page2Grid">
+                                            <!-- صفحة ثانية افتراضياً فارغة -->
+                                        </div>
+                                    </div>
+                                </div>
+                
+                <!-- Dock -->
+                <div class="dock">
+                    <div class="dock-item" data-app="subject-search">
+                        <svg width="32" height="32" viewBox="0 0 48 48">
+                            <rect width="48" height="48" rx="12" fill="#0A6ED1"/>
+                            <path d="M20 14L20 34M20 14L28 22M20 14L12 22" stroke="white" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <div class="dock-item" data-app="gpa-seu">
+                        <svg width="32" height="32" viewBox="0 0 48 48">
+                            <rect width="48" height="48" rx="12" fill="#16A34A"/>
+                            <path d="M14 28L20 18L26 28L32 18" stroke="white" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <div class="dock-item" data-app="settings">
+                        <svg width="32" height="32" viewBox="0 0 48 48">
+                            <rect width="48" height="48" rx="12" fill="#6B7280"/>
+                            <circle cx="24" cy="24" r="6" stroke="white" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <!-- Page Indicators -->
+                <div class="page-indicators">
+                    <span class="indicator active"></span>
+                    <span class="indicator"></span>
+                </div>
+            </div>
+            
+            <!-- App View -->
+            <div class="app-view" id="appView">
+                <!-- App Header -->
+                <div class="app-header">
+                    <button class="btn-back" id="btnBack">
+                        <svg width="24" height="24" viewBox="0 0 24 24">
+                            <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        </svg>
+                    </button>
+                    <h2 class="app-title" id="appTitle">التطبيق</h2>
+                    <button class="btn-menu">
+                        <svg width="24" height="24" viewBox="0 0 24 24">
+                            <circle cx="12" cy="5" r="2" fill="currentColor"/>
+                            <circle cx="12" cy="12" r="2" fill="currentColor"/>
+                            <circle cx="12" cy="19" r="2" fill="currentColor"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- App Content -->
+                <div class="app-content" id="appContent">
+                    <!-- Content will be loaded here -->
+                </div>
+                
+                <!-- Bottom Navigation -->
+                <div class="bottom-nav">
+                    <button class="nav-item active" data-tab="home">
+                        <svg width="24" height="24" viewBox="0 0 24 24">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                        <span>الرئيسية</span>
+                    </button>
+                    <button class="nav-item" data-tab="search">
+                        <svg width="24" height="24" viewBox="0 0 24 24">
+                            <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>بحث</span>
+                    </button>
+                    <button class="nav-item" data-tab="profile">
+                        <svg width="24" height="24" viewBox="0 0 24 24">
+                            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                        <span>الملف</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Settings Screen -->
+            <div class="settings-screen" id="settingsScreen">
+                <div class="app-header">
+                    <button class="btn-back" id="btnBackSettings">
+                        <svg width="24" height="24" viewBox="0 0 24 24">
+                            <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        </svg>
+                    </button>
+                    <h2 class="app-title" data-i18n="Settings">الإعدادات</h2>
+                </div>
+                
+                <div class="settings-content">
+                    <!-- Profile Section -->
+                    <div class="settings-profile">
+                        <div class="profile-avatar">👤</div>
+                        <div class="profile-info">
+                            <h3>مستخدم SEU-Hub</h3>
+                            <p>student@seu.edu.sa</p>
+                        </div>
+                    </div>
+
+                    <!-- Language Settings -->
+                    <div class="settings-section">
+                        <h3 class="section-title" data-i18n="Language">اللغة</h3>
+                        <div class="settings-item">
+                            <div class="item-info">
+                                <span class="item-label" data-i18n="Choose Language">تغيير اللغة</span>
+                            </div>
+                            <div class="language-toggle-mobile">
+                                <button class="lang-btn-mobile active" data-lang="ar">العربية</button>
+                                <button class="lang-btn-mobile" data-lang="en">English</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Display Settings -->
+                    <div class="settings-section">
+                        <h3 class="section-title" data-i18n="Display">العرض والمظهر</h3>
+                        <div class="settings-item">
+                            <div class="item-info">
+                                <span class="item-label">الخلفية</span>
+                            </div>
+                        </div>
+                        <div class="wallpaper-grid-mobile">
+                            <div class="wallpaper-option-mobile active" data-wallpaper="default">
+                                <div class="wallpaper-preview-mobile" style="background: linear-gradient(135deg, #0A6ED1 0%, #055AAB 50%, #2A2D36 100%)"></div>
+                                <span>افتراضي</span>
+                            </div>
+                            <div class="wallpaper-option-mobile" data-wallpaper="ocean">
+                                <div class="wallpaper-preview-mobile" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%)"></div>
+                                <span>المحيط</span>
+                            </div>
+                            <div class="wallpaper-option-mobile" data-wallpaper="sunset">
+                                <div class="wallpaper-preview-mobile" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"></div>
+                                <span>غروب</span>
+                            </div>
+                            <div class="wallpaper-option-mobile" data-wallpaper="forest">
+                                <div class="wallpaper-preview-mobile" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"></div>
+                                <span>الغابة</span>
+                            </div>
+                            <div class="wallpaper-option-mobile" data-wallpaper="night">
+                                <div class="wallpaper-preview-mobile" style="background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%)"></div>
+                                <span>الليل</span>
+                            </div>
+                            <div class="wallpaper-option-mobile" data-wallpaper="aurora">
+                                <div class="wallpaper-preview-mobile" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)"></div>
+                                <span>الشفق</span>
+                            </div>
+                        </div>
+                        <div class="settings-item theme-selector-mobile">
+                            <div class="item-info">
+                                <span class="item-label">المظهر</span>
+                            </div>
+                            <div class="theme-options-mobile">
+                                <button class="theme-btn-mobile active" data-theme="light">
+                                    <span class="theme-icon">☀️</span>
+                                    <span>فاتح</span>
+                                </button>
+                                <button class="theme-btn-mobile" data-theme="dark">
+                                    <span class="theme-icon">🌙</span>
+                                    <span>داكن</span>
+                                </button>
+                                <button class="theme-btn-mobile" data-theme="auto">
+                                    <span class="theme-icon">🌗</span>
+                                    <span>تلقائي</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="settings-item">
+                            <div class="item-info">
+                                <span class="item-label">حجم النص</span>
+                                <span class="item-value" id="textSizeValue">متوسط</span>
+                            </div>
+                            <input type="range" class="text-size-slider-mobile" min="75" max="150" value="100" step="25">
+                        </div>
+                        <div class="settings-item">
+                            <div class="item-info">
+                                <span class="item-label">السطوع</span>
+                                <span class="item-value" id="brightnessValue">80%</span>
+                            </div>
+                            <input type="range" class="brightness-slider" min="0" max="100" value="80" step="10">
+                        </div>
+                    </div>
+
+                    <!-- Notifications Settings -->
+                    <div class="settings-section">
+                        <h3 class="section-title">الإشعارات</h3>
+                        <div class="settings-item toggle-item">
+                            <div class="item-info">
+                                <span class="item-label">إظهار الإشعارات</span>
+                                <span class="item-desc">السماح بالإشعارات من التطبيقات</span>
+                            </div>
+                            <label class="toggle-switch-mobile">
+                                <input type="checkbox" checked class="notif-toggle-mobile">
+                                <span class="toggle-slider-mobile"></span>
+                            </label>
+                        </div>
+                        <div class="settings-item toggle-item">
+                            <div class="item-info">
+                                <span class="item-label">الأصوات</span>
+                                <span class="item-desc">تشغيل صوت عند وصول إشعار</span>
+                            </div>
+                            <label class="toggle-switch-mobile">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider-mobile"></span>
+                            </label>
+                        </div>
+                        <div class="settings-item toggle-item">
+                            <div class="item-info">
+                                <span class="item-label">الاهتزاز</span>
+                                <span class="item-desc">اهتزاز عند وصول إشعار</span>
+                            </div>
+                            <label class="toggle-switch-mobile">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider-mobile"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- App Settings -->
+                    <div class="settings-section">
+                        <h3 class="section-title">التطبيقات</h3>
+                        <div class="app-list-mobile">
+                            <div class="app-item-mobile">
+                                <span class="app-icon-mobile-small">📚</span>
+                                <div class="app-info-mobile">
+                                    <span class="app-name-mobile">Subject Search</span>
+                                    <span class="app-size-mobile">15.2 MB</span>
+                                </div>
+                                <button class="app-btn-mobile">فتح</button>
+                            </div>
+                            <div class="app-item-mobile">
+                                <span class="app-icon-mobile-small">📊</span>
+                                <div class="app-info-mobile">
+                                    <span class="app-name-mobile">GPA Calculator</span>
+                                    <span class="app-size-mobile">8.5 MB</span>
+                                </div>
+                                <button class="app-btn-mobile">فتح</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Storage -->
+                    <div class="settings-section">
+                        <h3 class="section-title">التخزين</h3>
+                        <div class="storage-mobile">
+                            <div class="storage-bar-mobile">
+                                <div class="storage-used-mobile" style="width: 35%"></div>
+                            </div>
+                            <div class="storage-info-mobile">
+                                <span>تم استخدام 35 GB</span>
+                                <span>100 GB متاح</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- About -->
+                    <div class="settings-section">
+                        <h3 class="section-title">حول النظام</h3>
+                        <div class="about-mobile">
+                            <div class="about-item-mobile">
+                                <span class="about-label">الاسم</span>
+                                <span class="about-value">SEU-Hub Mobile OS</span>
+                            </div>
+                            <div class="about-item-mobile">
+                                <span class="about-label">الإصدار</span>
+                                <span class="about-value">1.0.0</span>
+                            </div>
+                            <div class="about-item-mobile">
+                                <span class="about-label">تاريخ البناء</span>
+                                <span class="about-value">نوفمبر 2025</span>
+                            </div>
+                            <div class="about-item-mobile">
+                                <span class="about-label">المعالج</span>
+                                <span class="about-value">Snapdragon 8 Gen 2</span>
+                            </div>
+                            <div class="about-item-mobile">
+                                <span class="about-label">الذاكرة</span>
+                                <span class="about-value">8 GB RAM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Gesture Indicator -->
+        <div class="gesture-indicator"></div>
+
+        <!-- Control Center -->
+        <div class="control-center" id="controlCenter">
+            <div class="control-header">
+                <h3>مركز التحكم</h3>
+                <button class="control-close" id="btnCloseControl">✕</button>
+            </div>
+            
+            <div class="control-grid">
+                <button class="control-tile" data-control="wifi">
+                    <div class="control-icon">📶</div>
+                    <div class="control-label">Wi-Fi</div>
+                    <div class="control-status">SEU-Network</div>
+                </button>
+                
+                <button class="control-tile" data-control="bluetooth">
+                    <div class="control-icon">🔵</div>
+                    <div class="control-label">Bluetooth</div>
+                    <div class="control-status">إيقاف</div>
+                </button>
+                
+                <button class="control-tile" data-control="airplane">
+                    <div class="control-icon">✈️</div>
+                    <div class="control-label">وضع الطيران</div>
+                    <div class="control-status">إيقاف</div>
+                </button>
+                
+                <button class="control-tile" data-control="dnd">
+                    <div class="control-icon">🌙</div>
+                    <div class="control-label">عدم الإزعاج</div>
+                    <div class="control-status">إيقاف</div>
+                </button>
+            </div>
+            
+            <div class="brightness-control">
+                <div class="control-label-row">
+                    <span>☀️ السطوع</span>
+                    <span id="brightnessPercent">80%</span>
+                </div>
+                <input type="range" class="control-slider" id="brightnessControl" min="0" max="100" value="80">
+            </div>
+            
+            <div class="volume-control">
+                <div class="control-label-row">
+                    <span>🔊 الصوت</span>
+                    <span id="volumePercent">60%</span>
+                </div>
+                <input type="range" class="control-slider" id="volumeControl" min="0" max="100" value="60">
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

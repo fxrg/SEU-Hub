@@ -1,0 +1,139 @@
+/**
+ * SEU-Hub - نظام الألوان المشترك
+ * Design System Colors
+ */
+
+:root {
+  /* Primary Colors */
+  --primary-blue: #0A6ED1;
+  --primary-blue-dark: #055AAB;
+  --primary-blue-light: #3B8DE0;
+  --primary-blue-hover: #0960B8;
+  
+  /* Neutral Colors */
+  --gray-50: #FAFBFC;
+  --gray-100: #F3F4F6;
+  --gray-200: #E6E7EB;
+  --gray-300: #D1D3D9;
+  --gray-400: #9EA2AD;
+  --gray-500: #6B7280;
+  --gray-600: #555A66;
+  --gray-700: #3F4450;
+  --gray-800: #2A2D36;
+  --gray-900: #0B0B0B;
+  
+  /* Surface Colors */
+  --surface-primary: #FFFFFF;
+  --surface-secondary: #F8F9FA;
+  --surface-tertiary: #F3F4F6;
+  --surface-hover: #FAFBFC;
+  --surface-active: #E6E7EB;
+  
+  /* Semantic Colors */
+  --success: #16A34A;
+  --success-light: #22C55E;
+  --success-dark: #15803D;
+  
+  --warning: #F59E0B;
+  --warning-light: #FBBF24;
+  --warning-dark: #D97706;
+  
+  --error: #DC2626;
+  --error-light: #EF4444;
+  --error-dark: #B91C1C;
+  
+  --info: #0EA5E9;
+  --info-light: #38BDF8;
+  --info-dark: #0284C7;
+  
+  /* Text Colors */
+  --text-primary: #0B0B0B;
+  --text-secondary: #555A66;
+  --text-tertiary: #6B7280;
+  --text-disabled: #9EA2AD;
+  --text-on-primary: #FFFFFF;
+  
+  /* Border Colors */
+  --border-light: #E6E7EB;
+  --border-medium: #D1D3D9;
+  --border-dark: #9EA2AD;
+  --border-focus: var(--primary-blue);
+  
+  /* Shadow Colors */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  
+  /* Window Colors */
+  --window-chrome: #FFFFFF;
+  --window-border: #D1D3D9;
+  --window-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  
+  /* Taskbar Colors */
+  --taskbar-bg: #2A2D36;
+  --taskbar-hover: #3F4450;
+  --taskbar-active: #555A66;
+  
+  /* Overlay Colors */
+  --overlay-dark: rgba(0, 0, 0, 0.5);
+  --overlay-light: rgba(255, 255, 255, 0.9);
+  
+  /* Background Gradients */
+  --gradient-primary: linear-gradient(135deg, #0A6ED1 0%, #3B8DE0 100%);
+  --gradient-surface: linear-gradient(180deg, #FFFFFF 0%, #F8F9FA 100%);
+  
+  /* Accent Colors for Apps */
+  --accent-subject-search: #0A6ED1;
+  --accent-gpa: #16A34A;
+  --accent-settings: #6B7280;
+  
+  /* Interactive States */
+  --hover-opacity: 0.9;
+  --active-opacity: 0.8;
+  --disabled-opacity: 0.5;
+  
+  /* Z-index Layers */
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-modal: 200;
+  --z-notification: 300;
+  --z-tooltip: 400;
+  --z-taskbar: 500;
+}
+
+/* Dark Theme (Optional) */
+[data-theme="dark"] {
+  --surface-primary: #1A1D24;
+  --surface-secondary: #2A2D36;
+  --surface-tertiary: #3F4450;
+  
+  --text-primary: #F3F4F6;
+  --text-secondary: #D1D3D9;
+  --text-tertiary: #9EA2AD;
+  
+  --border-light: #3F4450;
+  --border-medium: #555A66;
+  
+  --window-chrome: #2A2D36;
+  --window-border: #555A66;
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  :root {
+    --border-light: #000000;
+    --text-secondary: #000000;
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0ms;
+    --transition-normal: 0ms;
+    --transition-slow: 0ms;
+  }
+}

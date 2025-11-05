@@ -1,0 +1,49 @@
+{
+  "name": "seu-hub",
+  "version": "1.0.0",
+  "description": "نظام تشغيل تعليمي متكامل لطلاب الجامعة السعودية الإلكترونية - SEU-Hub Operating System",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -l 3000",
+    "dev": "serve -l 3000",
+    "build": "echo 'No build step required - static files'",
+    "test": "echo 'Tests not yet implemented'",
+    "lint:css": "stylelint **/*.css",
+    "format": "prettier --write **/*.{html,css,js,json,md}"
+  },
+  "keywords": [
+    "education",
+    "operating-system",
+    "windows",
+    "mobile",
+    "pwa",
+    "arabic",
+    "rtl",
+    "seu",
+    "prince-sultan-university"
+  ],
+  "author": "SEU-Hub Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/SEU-Hub.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/SEU-Hub/issues"
+  },
+  "homepage": "https://github.com/username/SEU-Hub#readme",
+  "devDependencies": {
+    "prettier": "^3.0.0",
+    "stylelint": "^15.0.0",
+    "serve": "^14.0.0"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 1%",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEU-Hub - نظام التشغيل</title>
+    <link rel="stylesheet" href="../shared/colors.css">
+    <link rel="stylesheet" href="../shared/fonts.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="../shared/i18n.js"></script>
+</head>
+<body>
+    <!-- Desktop Container -->
+    <div class="desktop-container">
+        <!-- Wallpaper Background -->
+        <div class="wallpaper" id="wallpaper"></div>
+        
+        <!-- Desktop Icons -->
+        <div class="desktop-icons">
+            <div class="desktop-icon" data-app="subject-search">
+                <div class="icon-image">
+                    <svg width="48" height="48" viewBox="0 0 48 48">
+                        <defs>
+                            <linearGradient id="iconGradBlue" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#0EA5E9"/>
+                                <stop offset="100%" stop-color="#0A6ED1"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="48" height="48" rx="10" fill="url(#iconGradBlue)"/>
+                        <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                        <path d="M20 14L20 34M20 14L28 22M20 14L12 22" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="icon-label" data-i18n="Subject Search">Subject Search</span>
+            </div>
+            
+            <div class="desktop-icon" data-app="gpa-seu">
+                <div class="icon-image">
+                    <svg width="48" height="48" viewBox="0 0 48 48">
+                        <defs>
+                            <linearGradient id="iconGradGreen" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#34D399"/>
+                                <stop offset="100%" stop-color="#16A34A"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="48" height="48" rx="10" fill="url(#iconGradGreen)"/>
+                        <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                        <path d="M14 28L20 18L26 28L32 18" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="icon-label" data-i18n="GPA Calculator">GPA Calculator</span>
+            </div>
+            
+            <div class="desktop-icon" data-app="browser">
+                <div class="icon-image">
+                    <svg width="48" height="48" viewBox="0 0 48 48">
+                        <defs>
+                            <linearGradient id="iconGradCyan" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#22D3EE"/>
+                                <stop offset="100%" stop-color="#0EA5E9"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="48" height="48" rx="10" fill="url(#iconGradCyan)"/>
+                        <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                        <circle cx="24" cy="24" r="10" stroke="white" stroke-width="2" fill="none"/>
+                        <path d="M14 24h20M24 14v20" stroke="white" stroke-width="2"/>
+                    </svg>
+                </div>
+                <span class="icon-label" data-i18n="Browser">المتصفح</span>
+            </div>
+
+            <div class="desktop-icon" data-app="app-store">
+                <div class="icon-image">
+                    <svg width="48" height="48" viewBox="0 0 48 48">
+                        <defs>
+                            <linearGradient id="iconGradPurple" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#A78BFA"/>
+                                <stop offset="100%" stop-color="#8B5CF6"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="48" height="48" rx="10" fill="url(#iconGradPurple)"/>
+                        <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                        <path d="M12 18h24l-2 18H14l-2-18zm4-2a4 4 0 0 1 8 0m0 0a4 4 0 0 0 8 0" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="icon-label" data-i18n="App Store">المتجر</span>
+            </div>
+
+            <div class="desktop-icon" data-app="settings">
+                <div class="icon-image">
+                    <svg width="48" height="48" viewBox="0 0 48 48">
+                        <defs>
+                            <linearGradient id="iconGradGray" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#9CA3AF"/>
+                                <stop offset="100%" stop-color="#6B7280"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="48" height="48" rx="10" fill="url(#iconGradGray)"/>
+                        <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                        <circle cx="24" cy="24" r="6" stroke="white" stroke-width="2" fill="none"/>
+                        <path d="M24 12V16M24 32V36M36 24H32M16 24H12M31.8 16.2L28.8 19.2M19.2 28.8L16.2 31.8M31.8 31.8L28.8 28.8M19.2 19.2L16.2 16.2" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="icon-label" data-i18n="Settings">الإعدادات</span>
+            </div>
+
+            <div class="desktop-icon" data-app="file-explorer">
+                <div class="icon-image">
+                    <svg width="48" height="48" viewBox="0 0 48 48">
+                        <defs>
+                            <linearGradient id="iconGradYellow" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#FCD34D"/>
+                                <stop offset="100%" stop-color="#F59E0B"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="48" height="48" rx="10" fill="url(#iconGradYellow)"/>
+                        <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                        <path d="M14 18h8l2 3h10v13H14V18z" fill="white" opacity="0.9"/>
+                        <path d="M14 21h20" stroke="white" stroke-width="1.5" opacity="0.5"/>
+                    </svg>
+                </div>
+                <span class="icon-label" data-i18n="File Explorer">مستكشف الملفات</span>
+            </div>
+
+            <div class="desktop-icon" data-app="recycle-bin" data-special="recycle">
+                <div class="icon-image">
+                    <svg width="48" height="48" viewBox="0 0 48 48">
+                        <defs>
+                            <linearGradient id="iconGradRecycle" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#64748B"/>
+                                <stop offset="100%" stop-color="#475569"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="48" height="48" rx="10" fill="url(#iconGradRecycle)"/>
+                        <circle cx="24" cy="24" r="22" fill="white" opacity="0.06"/>
+                        <path d="M16 18l2 18h12l2-18" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+                        <path d="M14 18h20M20 18V14h8v4" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M21 22v10M27 22v10" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="icon-label" data-i18n="Recycle Bin">سلة المحذوفات</span>
+            </div>
+        </div>
+        
+        <!-- Windows Container -->
+        <div class="windows-container" id="windowsContainer"></div>
+        
+        <!-- Notification Center -->
+        <div class="notification-center" id="notificationCenter">
+            <div class="notification-header">
+                <h3 data-i18n="Notifications">الإشعارات</h3>
+                <button class="btn-clear-all" data-i18n="Clear All">مسح الكل</button>
+            </div>
+            <div class="notification-list" id="notificationList">
+                <div class="notification-item">
+                    <div class="notification-icon">🔔</div>
+                    <div class="notification-content">
+                        <h4>مرحباً بك في SEU-Hub</h4>
+                        <p>النظام جاهز للاستخدام</p>
+                        <span class="notification-time">الآن</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Start Menu -->
+        <div class="start-menu" id="startMenu">
+            <div class="start-menu-header">
+                <input type="text" class="start-search" placeholder="ابحث عن تطبيق..." id="startSearch" data-i18n-placeholder="Search apps...">
+            </div>
+            <div class="start-menu-content">
+                <div class="pinned-apps">
+                    <h4 data-i18n="Pinned Apps">التطبيقات المثبتة</h4>
+                    <div class="app-grid">
+                        <div class="app-tile" data-app="subject-search">
+                            <div class="app-tile-icon">
+                                <svg width="32" height="32" viewBox="0 0 48 48">
+                                    <rect width="48" height="48" rx="8" fill="#0A6ED1"/>
+                                    <path d="M20 14L20 34M20 14L28 22M20 14L12 22" stroke="white" stroke-width="3"/>
+                                </svg>
+                            </div>
+                            <span data-i18n="Subject Search">Subject Search</span>
+                        </div>
+                        <div class="app-tile" data-app="gpa-seu">
+                            <div class="app-tile-icon">
+                                <svg width="32" height="32" viewBox="0 0 48 48">
+                                    <rect width="48" height="48" rx="8" fill="#16A34A"/>
+                                    <path d="M14 28L20 18L26 28L32 18" stroke="white" stroke-width="3"/>
+                                </svg>
+                            </div>
+                            <span data-i18n="GPA Calculator">GPA Calculator</span>
+                        </div>
+                        <div class="app-tile" data-app="browser">
+                            <div class="app-tile-icon">
+                                <svg width="32" height="32" viewBox="0 0 48 48">
+                                    <rect width="48" height="48" rx="8" fill="#0EA5E9"/>
+                                    <circle cx="24" cy="24" r="10" stroke="white" stroke-width="2" fill="none"/>
+                                    <path d="M14 24h20M24 14v20" stroke="white" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <span data-i18n="Browser">المتصفح</span>
+                        </div>
+                        <div class="app-tile" data-app="app-store">
+                            <div class="app-tile-icon">
+                                <svg width="32" height="32" viewBox="0 0 48 48">
+                                    <rect width="48" height="48" rx="8" fill="#8B5CF6"/>
+                                    <path d="M10 16h28l-2 20H12l-2-20zm6-2a4 4 0 0 1 8 0m0 0a4 4 0 0 0 8 0" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <span data-i18n="App Store">المتجر</span>
+                        </div>
+                        <div class="app-tile" data-app="settings">
+                            <div class="app-tile-icon">
+                                <svg width="32" height="32" viewBox="0 0 48 48">
+                                    <rect width="48" height="48" rx="8" fill="#6B7280"/>
+                                    <circle cx="24" cy="24" r="6" stroke="white" stroke-width="2" fill="none"/>
+                                </svg>
+                            </div>
+                            <span data-i18n="Settings">الإعدادات</span>
+                        </div>
+                        <div class="app-tile" data-app="file-explorer">
+                            <div class="app-tile-icon">
+                                <svg width="32" height="32" viewBox="0 0 48 48">
+                                    <rect width="48" height="48" rx="8" fill="#F59E0B"/>
+                                    <path d="M14 18h8l2 3h10v13H14V18z" fill="white" opacity="0.9"/>
+                                </svg>
+                            </div>
+                            <span data-i18n="File Explorer">مستكشف الملفات</span>
+                        </div>
+                        <div class="app-tile" data-app="recycle-bin">
+                            <div class="app-tile-icon">
+                                <svg width="32" height="32" viewBox="0 0 48 48">
+                                    <rect width="48" height="48" rx="8" fill="#64748B"/>
+                                    <path d="M16 18l2 18h12l2-18M14 18h20M20 18V14h8v4" stroke="white" stroke-width="2" fill="none"/>
+                                </svg>
+                            </div>
+                            <span data-i18n="Recycle Bin">سلة المحذوفات</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recent-apps">
+                    <h4 data-i18n="Recent Apps">التطبيقات الأخيرة</h4>
+                    <div class="app-list">
+                        <div class="app-list-item" data-app="subject-search">
+                            <span data-i18n="Subject Search">Subject Search</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Taskbar -->
+        <div class="taskbar">
+            <button class="taskbar-btn start-btn" id="startBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24">
+                    <rect width="10" height="10" x="2" y="2" fill="currentColor" rx="1"/>
+                    <rect width="10" height="10" x="12" y="2" fill="currentColor" rx="1"/>
+                    <rect width="10" height="10" x="2" y="12" fill="currentColor" rx="1"/>
+                    <rect width="10" height="10" x="12" y="12" fill="currentColor" rx="1"/>
+                </svg>
+            </button>
+            
+            <div class="taskbar-search">
+                <svg width="16" height="16" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
+                    <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <input type="text" placeholder="بحث سريع..." id="taskbarSearch" data-i18n-placeholder="Type here to search">
+            </div>
+            
+            <div class="taskbar-apps" id="taskbarApps"></div>
+            
+            <div class="system-tray">
+                <button class="tray-icon" id="notificationBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span class="notification-badge">1</span>
+                </button>
+                <div class="tray-clock" id="trayClock">
+                    <div class="time">00:00</div>
+                    <div class="date">الثلاثاء، 5 نوفمبر</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
